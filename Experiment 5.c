@@ -1,3 +1,4 @@
+//Zensu-IT143
 //Find out sum and average of N numbers using arrays.
 #include<stdio.h>
 int main()
